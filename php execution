@@ -1,0 +1,31 @@
+Steps to Run a PHP Program Using XAMPP
+1. Start the Server
+Open XAMPP Control Panel
+Click Start next to Apache
+Minimize XAMPP (keep it running)
+Open Notepad
+Write your PHP program
+Click File → Save As
+Save the file with .php extension
+addition.php
+Local Disk (C:) → xampp → htdocs
+Create a new folder
+Open the folder
+Paste or save your PHP file inside it
+C:\xampp\htdocs\add\addition.php
+4. Run the PHP File in Browser
+Open Chrome
+In the address bar, type:
+Copy code
+
+localhost/add/addition.php
+Press Enter
+5. Edit and Refresh (If Needed)
+If you make changes to the PHP file:
+Save the file
+Refresh the browser page
+✅ Your PHP program will now execute and display output in the browser.
+If you want, I can also:
+Rewrite this as exam answers
+Convert it into a flowchart
+Add a sample PHP program
